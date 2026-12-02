@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ATHOS_logo.png" alt="ATHOS Logo" width="250"/>
+  <img src="ATHOS_logo.png" alt="ATHOS Logo" width="250"/>
 </p>
 
 # ATHOS-Modelica
